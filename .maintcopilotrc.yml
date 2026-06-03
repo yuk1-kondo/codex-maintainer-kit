@@ -1,0 +1,28 @@
+project:
+  name: codex-maintainer-kit
+  audience: open-source maintainers
+  default_language: ja
+
+triage:
+  labels:
+    bug: ["bug", "crash", "error", "failed", "例外", "落ちる", "不具合"]
+    docs: ["docs", "readme", "documentation", "ドキュメント"]
+    feature: ["feature", "request", "enhancement", "提案", "機能"]
+    security: ["security", "vulnerability", "xss", "csrf", "leak", "脆弱"]
+  require_reproduction: true
+  stale_after_days: 30
+
+review:
+  focus:
+    - correctness
+    - security
+    - tests
+    - backward_compatibility
+
+release_notes:
+  sections:
+    - Breaking Changes
+    - Features
+    - Fixes
+    - Documentation
+    - Maintenance

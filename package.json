@@ -1,0 +1,29 @@
+{
+  "name": "codex-maintainer-kit",
+  "version": "0.1.0",
+  "description": "A zero-dependency maintainer automation kit for OSS issue triage, PR review prep, and release notes.",
+  "type": "module",
+  "bin": {
+    "cmk": "src/cli.js"
+  },
+  "scripts": {
+    "triage:demo": "node src/cli.js triage --event examples/events/issue-bug.json",
+    "review:demo": "node src/cli.js review --event examples/events/pull-request.json",
+    "release:demo": "node src/cli.js release-notes --commits examples/events/commits.json",
+    "test": "node --test"
+  },
+  "keywords": [
+    "codex",
+    "openai",
+    "open-source",
+    "maintainer",
+    "github-action",
+    "triage",
+    "release-notes"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

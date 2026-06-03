@@ -1,0 +1,21 @@
+name: Codex Maintainer Kit
+description: Maintainer assistance for issue triage, PR review preparation, and release-note drafting.
+author: Codex Maintainer Kit contributors
+
+inputs:
+  mode:
+    description: "auto, triage, review, or release-notes"
+    required: false
+    default: auto
+  event-path:
+    description: "Path to a GitHub event JSON file"
+    required: false
+    default: ""
+  commits-path:
+    description: "Path to commit JSON for release-note generation"
+    required: false
+    default: ""
+
+runs:
+  using: node20
+  main: src/cli.js

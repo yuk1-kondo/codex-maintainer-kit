@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest a maintainer workflow that should be automated.
+title: "feat: "
+labels: [enhancement, needs-triage]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What maintainer toil should this reduce?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should the kit do?
+    validations:
+      required: true

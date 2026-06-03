@@ -1,0 +1,8 @@
+{
+  "commits": [
+    { "message": "feat: add issue triage assistant" },
+    { "message": "fix: handle empty issue bodies" },
+    { "message": "docs: add GitHub Action usage" },
+    { "message": "chore: add contribution guide" }
+  ]
+}

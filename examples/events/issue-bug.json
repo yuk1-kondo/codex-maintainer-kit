@@ -1,0 +1,6 @@
+{
+  "issue": {
+    "title": "Bug: triage command crashes on empty issue body",
+    "body": "The triage command fails when an issue has no body. Actual result: TypeError. Expected result: the tool should ask for more information. Environment: Node 20 on macOS. Reproduction steps: run cmk triage against an issue fixture with an empty body."
+  }
+}

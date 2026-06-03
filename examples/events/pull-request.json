@@ -1,0 +1,11 @@
+{
+  "pull_request": {
+    "title": "feat: add release note generation",
+    "body": "Adds release note grouping for conventional commits.",
+    "files": [
+      { "filename": "src/maintainerKit.js" },
+      { "filename": "tests/maintainerKit.test.js" },
+      { "filename": "README.md" }
+    ]
+  }
+}
